@@ -1,4 +1,4 @@
-package com.beyondyakana
+package com.beyond.yak.ana
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

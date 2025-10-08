@@ -1,4 +1,4 @@
-package com.beyondyakana
+package com.beyond.yak.ana
 
 import android.app.Application
 import com.facebook.react.PackageList
