@@ -20,7 +20,7 @@ type Place = {
 };
 
 export default function PopularPlacesScreen({ navigation }: any) {
-  const ANDROID_TOP_OFFSET = Platform.OS === 'android' ? 20 : 0;
+  const ANDROID_TOP_OFFSET = Platform.OS === 'android' ? 10 : 0;
   
   const data = useMemo<Place[]>(
     () => [
@@ -212,7 +212,7 @@ const styles = StyleSheet.create({
   card: {
     flexDirection: 'row',
     alignSelf: 'center',
-    width: 361,
+    width: '100%',
     backgroundColor: '#1C1121',
     borderRadius: 22,
     padding: 16,
